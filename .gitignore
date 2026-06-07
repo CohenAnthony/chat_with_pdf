@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+build/
+*.egg-info/
+node_modules/
+.next/
+storage/
+*.log
+.DS_Store

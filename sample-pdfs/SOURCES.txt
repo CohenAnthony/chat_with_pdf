@@ -1,0 +1,11 @@
+PDF d'exemple utilisés pour tester (placez-les ici ou utilisez ces liens publics) :
+
+1. Déclaration des droits de l'homme — texte court, propre.
+2. Un article scientifique arXiv (~10-15 p.) — sections, tableaux.
+3. Un rapport long (~50 p.) — test de charge / pagination.
+4. Un PDF scanné (image, sans texte) — doit déclencher l'erreur "aucun texte extractible".
+5. Un PDF vide — doit être rejeté proprement.
+
+Liens suggérés :
+- https://www.un.org/fr/about-us/universal-declaration-of-human-rights
+- https://arxiv.org/pdf/1706.03762 (Attention Is All You Need)

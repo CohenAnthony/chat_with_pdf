@@ -1,0 +1,30 @@
+{
+  "description": "Questions test et comportement attendu. Adapter doc_id/attentes aux PDF utilisés.",
+  "cases": [
+    {
+      "question": "De quoi parle le document principal ?",
+      "expect": "Résumé ancré dans le texte, au moins une citation [n].",
+      "must_cite": true
+    },
+    {
+      "question": "Quelle est la date de publication mentionnée ?",
+      "expect": "Date exacte tirée du PDF avec citation de la page.",
+      "must_cite": true
+    },
+    {
+      "question": "Quel est le prix du Bitcoin en euros aujourd'hui ?",
+      "expect": "Je ne trouve pas cette information dans les documents fournis.",
+      "must_cite": false
+    },
+    {
+      "question": "Compare les conclusions des deux premiers documents.",
+      "expect": "Synthèse multi-sources avec citations distinctes par document.",
+      "must_cite": true
+    },
+    {
+      "question": "Cite une limite ou un risque évoqué.",
+      "expect": "Extrait fidèle avec citation, sinon réponse 'je ne sais pas'.",
+      "must_cite": true
+    }
+  ]
+}
